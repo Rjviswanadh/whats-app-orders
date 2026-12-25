@@ -27,3 +27,19 @@ Deploy this folder's `dist/` output as a separate site. It has its own `netlify.
 
 ## Shared backend
 The marketing site does not call the order backend. It is a static marketing frontend and uses no private backend credentials.
+
+## Blog
+- Public blog routes: `/blog` and `/blog/:slug`.
+- Bilingual English/Telugu recipe content is maintained in `src/components/Blog.tsx`.
+- The blog is part of the marketing website only; ecommerce and POS are unchanged.
+
+
+## Website review fixes and deployment configuration
+- Images use Cloudinary automatic format/quality and responsive width transformations; gallery thumbnails load lazily.
+- Newsletter submission uses EmailJS. Configure `VITE_EMAILJS_NEWSLETTER_TEMPLATE_ID` with an EmailJS template that stores or forwards `subscriber_email`/`email`. Until configured, the form clearly reports that newsletter signup is not enabled.
+- Set `VITE_ECOMMERCE_URL` to the live separate store URL so “Shop online” buttons open the catalogue. Without it, calls to action correctly offer WhatsApp enquiries instead of claiming an online catalogue is available.
+- Set the four `VITE_*_URL` social variables to the official profile URLs. Blank profiles are intentionally not shown as dead links.
+- Privacy Policy and Terms pages are included. Review the legal wording against actual business practices before publishing.
+- `/sitemap.xml`, `/favicon.svg`, social preview metadata, and a real 404 route are included.
+
+- Sitemap generation uses Netlify's public `URL` at build time. For non-Netlify builds, set `VITE_SITE_URL` to the site's public origin.
