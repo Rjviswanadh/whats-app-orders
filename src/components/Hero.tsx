@@ -20,7 +20,7 @@ export const Hero: React.FC = () => (
         </a>
         <a href={whatsappChatUrl} target="_blank" rel="noopener noreferrer" className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-emerald-900 px-8 py-4 rounded-full font-semibold transition-all flex items-center justify-center w-full sm:w-auto"><Phone className="mr-2 h-5 w-5"/> Ask us a question</a>
       </div>
-      <p className="mt-6 text-sm text-emerald-100">Our online ordering facility is being prepared. Until it launches, contact us on WhatsApp for product availability, pack sizes and orders.</p>
+      <p className="mt-6 text-sm text-emerald-100">Our online ordering facility is being prepared with more features you like. Until it launches, contact us on WhatsApp for product availability, pack sizes and orders.</p>
     </div></div>
   </section>
 );
